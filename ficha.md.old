@@ -1,0 +1,117 @@
+# TPDE - 02
+## Ficha de OSINT
+
+### 1.
+
+*Open Source Intelligence* é o nome dado à recolha sistemática de informação aberta e disponível, com o objetivo de agregar e moldar perfis úteis para determinados objetivos... dos quais fazem parte ofensivas e ciberataques.
+
+No contexto de segurança ofensiva, como o objetivo é o *pentesting* para "achar os buracos a tapar", temos de preparar uma ofensiva. Para tal, quanto maior for a recolha e análise da informação disponível, melhor. Recolha de relações, contactos, páginas e presença, redes sociais (locais e publicações), informações legais, moradas... tudo isto serve para o desenho de um ataque individualizado.
+
+### 2.
+
+Devemos visar todas as opções disponíveis. Vamos bisbilhotar os sites da empresa, redes sociais, contactos, etc...
+
+Quando tudo o que estiver à vista for recolhido, usamos técnicas como *Google dorking*, DuckDuckGo (ou Yandex ou Baidu, se for das outras esferas de influência), para tentar especializar a nossa busca e consequente recolha.
+
+Depois passamos para a "coscuvilhice avançada" com *port and domain scans*, WHOIS, *cross-correlating* *nicknames*, *usernames* e *emails*.
+
+### 3.
+
+Como "coscuvilheiro" e "bisbilhoteiro" que sou, depois de episódios em que a vontade de vingança é superior à lógica, já conhecia o theHarvester e o Sherlock (e a sua *fork*, Maigret).
+
+Precisávamos de uma terceira, para a qual podemos escolher o Shodan, como apresentado pelo prof. Rui Silva. Facilita muito quando avançamos para alvos coletivos e para a "bisbilhotice avançada". No entanto, mais importante do que a sua facilidade é relembrar que é apenas uma ferramenta e que, em todo o caso, devemos fazer a nossa diligência de usar as ferramentas base, desde o Nmap e nslookup, etc., até ao Amass, Subfinder e outros.
+
+### 4.
+
+Esta aqui confesso que precisei de ajuda. Não sou propriamente o mais ético que vão encontrar; se houvesse um botão que me desse dinheiro em troca de uma vida humana aleatória (e não fosse considerado homicídio ou punível por lei), eu criava um *auto-clicker*.
+
+No entanto, vamos pela lógica.
+
+O mais identificável à partida seria limitar a recolha ao escopo do objetivo e descartar qualquer informação que seja íntima ou sensível e que não nos ajude em nada para o ataque: se descobrirmos uma amante, poderíamos guardar ou descartar essa informação, dependendo de este facto poder ser usado dentro do escopo do ataque (i.e., se *social engineering* e/ou chantagem estiverem em cima da mesa).
+
+### 5.
+
+**`"@ipbeja.pt" site:ipbeja.pt`**
+
+**IPBeja - Instituto Politécnico de Beja**
+
+https://www.ipbeja.pt
+
+> Os (as) interessados (as) deverão manifestar o seu interesse através do envio de candidatura para: **srv.secpres@ipbeja.pt** até 17 de novembro de 2026.
+
+**`"cibersegurança" file:*.pdf`**
+
+**SEGURANÇA E DEFESA DO CIBERESPAÇO - Portal do IDN**
+
+https://www.idn.gov.pt/pt/publicacoes/idnbrief/Documents/2022/IDN%20brief%20julho%202022_TextoIntegral.pdf
+
+> *A cibersegurança está intrinsecamente ligada ao digital, que é, na atualidade, uma das expressões mais significativas do engenho do ser humano. Importa, por isso, medir como é que a emergência de novas tecnologias impacta a segurança do ciberespaço.*
+
+### 6.
+
+**whois cm-evora.pt**
+
+*Registrar*: dns.pt
+Criação: 24/07/1997 00:00:00
+País: Portugal
+TLD: PT
+
+Contactos:
+- da CME: 0
+- da dns.pt: *luisa@dns.pt, assis.guerreiro@dns.pt, 211308200, 211312720*
+
+(Não considerei as moradas como contactos.)
+
+### 7.
+
+> https://www.linkedin.com/in/pedromiguelcarneiro/
+
+Pedro M. Carneiro
+
+Braga, Portugal
+
+Ligações institucionais:
+- CNCS
+- Institutos Superiores: IPVC, ISEP, ISAG, ISLA, IPP
+- Cruz Vermelha Portuguesa
+
+Interesses:
+- Cibersegurança ativa
+- Legislação sobre cibersegurança
+
+O perfil dele é super *curated*. Dever-se-ia saltar para fora do LinkedIn para explorar mais (à procura de algo de facto tangível, se *social engineering* fosse o objetivo).
+
+### 8.
+
+Ah, sim... a clássica MegaCorpOne da Offensive Security. *Really imaginative.*
+
+Uma empresa ~~fictícia~~ americana. Se pedissem ao ChatGPT para inventar uma, seria parecida. Foca-se no que é o atual *core* da escrita de ficção popular americana: *nanotech* com foco na saúde, eletrónica e, obviamente, aplicações militares.
+
+Localiza-se em Rachel (quer se considere uma *town* ou uma *city*), no estado de Nevada (o mesmo de Las Vegas, da Area 51 e dos testes nucleares). *Lovely stuff.*
+
+Vamos ao *cast* deste *show*:
+- Joe Sheer, CEO (joe@megacorpone.com)
+- Tom Hudson, Web Designer (thudson@megacorpone.com)
+- Tanya Rivera, Senior Developer (trivera@megacorpone.com)
+- Matt Smith, Marketing Director (msmith@megacorpone.com)
+- Alan Grofield, Security Director (agrofield@megacorpone.com)
+
+Também tem um email de HR, *because of course they do*!
+
+Tendo em conta os focos dos "atuais" projetos: *nanotech*, inovações médicas e armamento inteligente, estou surpreendido por não ver o Tom Cruise. Acho que ele iria adorar isto para um dos filmes dele.
+
+Também tem ofertas de emprego. Não me responderam.
+
+### 9.
+
+Assumindo uma relação com a pergunta anterior.
+
+Dadas as ofertas de emprego, conhecemos uma parte da sua *tech stack*: Citrix e FirePass. Pode-nos ser útil para o plano de um ataque mais técnico.
+
+No entanto...
+
+A maioria da informação aconselha um ataque de engenharia social, diretamente através de *spear phishing* ou aliciando com um *watering hole*.
+
+Isto porque a esmagadora maioria da informação recolhida é sobre Quem? e Onde? (assumindo o meu modelo pessoal de organização cartesiana de OSINT: O quê? Quem? Onde? Como?)
+
+Temos informações sobre o pessoal, as suas *roles*, contactos e áreas exploratórias profissionais, as quais podemos expandir com mais OSINT sobre as vidas e os perfis sociais.
