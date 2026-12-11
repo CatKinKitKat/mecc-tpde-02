@@ -1,0 +1,301 @@
+
+\documentclass[11pt,a4paper]{article}
+
+\usepackage[portuguese]{babel}
+\usepackage{graphicx}
+\usepackage{geometry}
+\geometry{margin=2.5cm}
+\usepackage{booktabs,longtable,array,calc}
+\usepackage{xurl}
+\usepackage{microtype}
+\usepackage{hyperref}
+\usepackage{soul}
+
+\newcounter{none}
+\setlength{\emergencystretch}{8em}
+\providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
+\title{Recolha de Informações na Internet (OSINT)}
+\author{Gonçalo Candeias Amaro}
+\date{2026}
+
+\begin{document}
+
+\begin{titlepage}
+  \thispagestyle{empty}
+  \centering
+  \vspace*{1.5cm}
+  {\Large Instituto Politécnica de Beja\par}
+  \vspace{0.5cm}
+  {\Large Escola Superior de Tecnologia e Gestão\par}
+  \vspace{0.5cm}
+  {\Large Mestrado em Engenharia de Cibersegurança e Cibercrime\par}
+  \vspace{1.5cm}
+  {\Large Testes de Penetração e Desenvolvimento de Exploits\par}
+  \vspace{1.0cm}
+  {\Huge\bfseries Recolha de Informações na Internet (OSINT)\par}
+    \vspace{0.5cm}
+  {\Large Ficha de Exercícios 02 -- Testes de Penetração e
+Desenvolvimento de Exploits\par}
+    \vspace{2.0cm}
+  {\Large Gonçalo Candeias Amaro\par}
+  \vspace{0.5cm}
+  {\Large Beja\par}
+  \vspace{0.5cm}
+  {\Large 2026\par}
+  \vfill
+\end{titlepage}
+
+\section{TPDE - 02}\label{tpde---02}
+
+\subsection{Ficha de OSINT}\label{ficha-de-osint}
+
+\subsubsection{1.}\label{section}
+
+\emph{Open Source Intelligence} é o nome dado à recolha sistemática,
+validação e análise de informação aberta e disponível, com o objetivo de
+produzir conhecimento útil para determinados objetivos\ldots{} dos quais
+fazem parte avaliações de exposição, operações defensivas e
+ciberataques.
+
+No contexto de segurança ofensiva, como o objetivo é o \emph{pentesting}
+autorizado para ``achar os buracos a tapar'', temos de preparar uma
+ofensiva. Para tal, quanto mais relevante, validada e contextualizada
+for a informação recolhida, melhor. Recolha de relações, contactos,
+páginas e presença, redes sociais (locais e publicações), informações
+legais, moradas\ldots{} tudo isto serve para o desenho de um ataque
+individualizado.
+
+\subsubsection{2.}\label{section-1}
+
+Devemos visar todas as opções disponíveis dentro do universo de fontes
+abertas. Vamos bisbilhotar os sites institucionais da empresa (para
+sacar atividade, contactos, colaboradores e projetos), redes sociais
+(para ver funções, ligações e interesses), ofertas de emprego (que
+muitas vezes descaiem-se sobre tecnologias internas) e registos públicos
+como WHOIS e DNS (para caracterizar domínios e infraestrutura).
+
+Quando tudo o que estiver à vista for recolhido, usamos técnicas como
+\emph{Google dorking} em motores de pesquisa como o Google, DuckDuckGo
+(ou Yandex ou Baidu, se for ``das outras esferas de influência'') para
+tentar especializar a nossa busca e consequente recolha.
+
+Depois passamos para a ``coscuvilhice avançada'', cruzando
+\emph{nicknames}, \emph{usernames}, \emph{emails} e consultando bases de
+dados públicas ou indexadores como o Shodan (que já foi lá espreitar os
+\emph{banners} por nós).
+
+\subsubsection{3.}\label{section-2}
+
+Como ``coscuvilheiro'' e ``bisbilhoteiro'' que sou, depois de episódios
+em que a vontade de vingança é superior à lógica, já conhecia o
+\textbf{Sherlock} (e a sua \emph{fork}, \textbf{Maigret}).
+
+Precisávamos de uma terceira, para a qual podemos escolher o
+\textbf{Shodan}, \emph{como apresentado pelo prof. Rui Silva}. Facilita
+muito quando avançamos para alvos coletivos e para a ``bisbilhotice
+avançada''.
+
+Convém não esquecer as ferramentas base de infraestrutura
+(\texttt{nmap}, \texttt{nslookup}, Amass, Subfinder) quando a
+investigação sair das redes sociais.
+
+\subsubsection{4.}\label{section-3}
+
+Esta aqui confesso que precisei de ajuda. Não sou propriamente o mais
+ético que vão encontrar; se houvesse um botão que me desse dinheiro em
+troca de uma vida humana aleatória (e não fosse considerado homicídio ou
+punível por lei), eu criava um \emph{auto-clicker}.
+
+\textbf{No entanto}, vamos pela lógica (e pela lei, \emph{claro}).
+
+Estar publicamente acessível não significa que seja \emph{free
+real-estate}: o tratamento de dados pessoais públicos continua sujeito a
+regras de proteção de dados.
+
+Temos de ter um objetivo definido, respeitar o âmbito autorizado,
+minimizar o que recolhemos, confirmar a exatidão dos factos, guardar a
+informação de forma segura e não a divulgar sem necessidade.
+
+Quanto a descartar informação íntima ou sensível que não ajude no
+trabalho: se descobrirmos uma amante, o facto de ``social engineering''
+estar no âmbito não é um cheque em branco.
+
+\subsubsection{5.}\label{section-4}
+
+\textbf{\texttt{"@ipbeja.pt"\ site:ipbeja.pt}}
+
+\textbf{IPBeja - Instituto Politécnico de Beja}
+
+\url{https://www.ipbeja.pt}
+
+\begin{quote}
+Os (as) interessados (as) deverão manifestar o seu interesse através do
+envio de candidatura para: \textbf{srv.secpres@ipbeja.pt} até 17 de
+novembro de 2026.
+\end{quote}
+
+\textbf{\texttt{"cibersegurança"\ filetype:pdf}}
+
+\textbf{SEGURANÇA E DEFESA DO CIBERESPAÇO - Portal do IDN}
+
+\url{https://www.idn.gov.pt/pt/publicacoes/idnbrief/Documents/2022/IDN\%20brief\%20julho\%202022_TextoIntegral.pdf}
+
+\begin{quote}
+\emph{A cibersegurança está intrinsecamente ligada ao digital, que é, na
+atualidade, uma das expressões mais significativas do engenho do ser
+humano. Importa, por isso, medir como é que a emergência de novas
+tecnologias impacta a segurança do ciberespaço.}
+\end{quote}
+
+\subsubsection{6.}\label{section-5}
+
+\textbf{\texttt{whois\ cm-evora.pt}}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Entidade gestora (\emph{Registry} / TLD \texttt{.pt})}:
+  Associação DNS.PT (\texttt{whois.dns.pt})
+\item
+  \textbf{Titular / Admin}: Município de Évora
+\item
+  \textbf{Criação}: 24/07/1997 00:00:00 (expira a 07/10/2031)
+\item
+  \textbf{País}: Portugal (\texttt{Country\ Code:\ PT})
+\item
+  \textbf{TLD}: \texttt{.pt}
+\end{itemize}
+
+Contactos:
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Do titular (Município de Évora)}: não aparecem emails nem
+  telefones no output do \texttt{whois.dns.pt}, apenas a morada postal
+  (\texttt{Praça\ do\ Sertório,\ 7000-506\ Évora}).
+\item
+  \textbf{Da entidade gestora do \texttt{.pt} (Associação DNS.PT)}:
+  \texttt{luisa@dns.pt} (administrativo),
+  \texttt{assis.guerreiro@dns.pt} (técnico), telefone
+  \texttt{(+351)\ 211308200}, fax \texttt{(+351)\ 211312720} e morada em
+  Lisboa.
+\end{itemize}
+
+\subsubsection{7.}\label{section-6}
+
+\begin{quote}
+\url{https://www.linkedin.com/in/pedromiguelcarneiro/}
+\end{quote}
+
+Pedro M. Carneiro Braga, Portugal
+
+Ligações institucionais:
+
+\begin{itemize}
+\tightlist
+\item
+  CNCS
+\item
+  Instituições de ensino superior: IPVC, ISEP, ISAG, ISLA, IPP
+\item
+  Cruz Vermelha Portuguesa
+\end{itemize}
+
+Áreas e interesses evidenciados no perfil:
+
+\begin{itemize}
+\tightlist
+\item
+  Cibersegurança, auditoria e conformidade (ISO 27001, NIS2, NIST CSF
+  2.0)
+\item
+  Proteção de dados e privacidade
+\item
+  Ensino e formação
+\end{itemize}
+
+O perfil dele é super \emph{curated}. Para aprofundar a análise (ou
+explorar algo de facto tangível, se \emph{social engineering} fosse o
+objetivo), seria necessário cruzar estas declarações com outras fontes
+públicas fora do LinkedIn.
+
+\subsubsection{8.}\label{section-7}
+
+Ah, sim\ldots{} a clássica MegaCorpOne da Offensive Security.
+\emph{Really imaginative.}
+
+\textbf{Metodologia de recolha:}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Ferramenta}: Google (\emph{dorking} direto nos motores de
+  pesquisa).
+\item
+  \textbf{Pesquisas}: \texttt{site:megacorpone.com},
+  \texttt{site:megacorpone.com\ "@megacorpone.com"} e
+  \texttt{site:megacorpone.com\ jobs}.
+\end{itemize}
+
+Uma empresa \st{fictícia} americana. Se pedissem ao ChatGPT para
+inventar uma, seria parecida. Foca-se no que é o atual \emph{core} da
+escrita de ficção popular americana: \emph{nanotech} com foco na saúde,
+eletrónica e, obviamente, aplicações militares.
+
+Localiza-se em Rachel (quer se considere uma \emph{town} ou uma
+\emph{city}), no estado de Nevada (o mesmo de Las Vegas, da Area 51 e
+dos testes nucleares). \emph{Lovely stuff.}
+
+Vamos ao \emph{cast} deste \emph{show} (retirado das páginas
+\emph{About} e \emph{Contact}):
+
+\begin{itemize}
+\tightlist
+\item
+  Joe Sheer, CEO (\texttt{joe@megacorpone.com})
+\item
+  Tom Hudson, Web Designer (\texttt{thudson@megacorpone.com})
+\item
+  Tanya Rivera, Senior Developer (\texttt{trivera@megacorpone.com})
+\item
+  Matt Smith, Marketing Director (\texttt{msmith@megacorpone.com})
+\item
+  Alan Grofield, IT and Security Director
+  (\texttt{agrofield@megacorpone.com})
+\end{itemize}
+
+Também tem um email de HR (\texttt{hr@megacorpone.com}), \emph{because
+of course they do}!
+
+Tendo em conta os focos dos ``atuais'' projetos: \emph{nanotech},
+inovações médicas e armamento inteligente, estou surpreendido por não
+ver o Tom Cruise. Acho que ele iria adorar isto para um dos filmes dele.
+
+Também tem ofertas de emprego (onde se mencionam Citrix e FirePass). Não
+me responderam.
+
+\subsubsection{9.}\label{section-8}
+
+Assumindo uma relação com a pergunta anterior.
+
+Dadas as ofertas de emprego, temos indícios de parte da sua \emph{tech
+stack}: Citrix e FirePass. Não confirma o inventário atual, mas dá
+pistas úteis para o plano de um ataque mais técnico.
+
+No entanto\ldots{}
+
+A informação recolhida sustenta sobretudo um cenário hipotético de
+engenharia social, diretamente através de \emph{spear phishing}. Um
+ataque de \emph{watering hole} também seria concebível em teoria, mas
+exigiria informação adicional sobre os sites habitualmente frequentados
+pelos alvos, o que não foi identificado nesta recolha.
+
+Isto porque a esmagadora maioria da informação recolhida é sobre Quem? e
+Onde? (assumindo o meu modelo pessoal de organização de OSINT: O quê?
+Quem? Onde? Como?). Temos informações sobre o pessoal, as suas
+\emph{roles}, contactos e áreas profissionais, as quais podemos expandir
+com mais OSINT sobre os seus perfis públicos.
+
+\end{document}
